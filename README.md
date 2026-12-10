@@ -1,0 +1,20 @@
+# Cylvince Models
+
+Public GGUF speech models used by **Cylvince Voice**, the on-device Persian
+dictation app.
+
+## v1
+
+| File | Model | Size | SHA-256 |
+| --- | --- | --- | --- |
+| `shenava-koochik-v1.5-Q8_0.gguf` | Shenava Koochik v1.5, 114M FastConformer RNN-T, Q8_0 | 129 MB | `dbd8c775b9c525f519095c5337e8af47c2a2efffb3c0a1bc41622068d7c78642` |
+| `nemotron-asr-streaming-farsi-Q4_K_M.gguf` | Nemotron Streaming Farsi 0.6B, Q4_K_M | 457 MB | `d2a32e5b54d342ea8fa58b094af3a1186ea0a512c24c64aa813a30dbf0aef703` |
+
+Download them from the [v1 release](https://github.com/smrjj/Cylvince-Models/releases/tag/v1).
+
+## Licenses
+
+- Shenava Koochik v1.5: Apache-2.0, (c) Reza Sayar / VisualEars.
+- Nemotron Streaming Farsi 0.6B: OpenMDW-1.1, NVIDIA.
+
+The app verifies each file's SHA-256 after download.
